@@ -1,5 +1,6 @@
 #### Inception
 * [Backlog](Backlog)
+* [Planning Inception](Planning Inception)
 ----------
 #### Sprint 1
 
