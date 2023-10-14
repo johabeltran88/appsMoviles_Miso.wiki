@@ -1,6 +1,7 @@
 #### Inception
 * [Backlog](Backlog)
 * [Planning Inception](Planning_Inception)
+* [Diseño de UI](Diseño)
 
 ----------
 #### Sprint 1
