@@ -1,6 +1,6 @@
 #### Inception
 * [Backlog](Backlog)
-* [Planning Inception](Planning_Inception)
+* [Video Semana 1](Planning_Inception)
 * [Diseño de UI](Diseño)
 
 ----------
