@@ -17,6 +17,7 @@
 | Respetar los horarios planificados a inicio de la semana para no afectar el tiempo personal o laboral de los demás integrantes. |
 | Enfocarnos en la solución de un problema rápidamente en vez de señalar el culpable. |
 | Intentaremos tener las entregas por tarde el día sábado de cada semana. |
+| Para la materia se realizarán reuniones los días lunes, miércoles y viernes a las 7 pm; en caso de no finalizar los entregables en los días mencionados habrá una cuarta reunión el sábado a las 10 am. | 
 
 ### Metodología
 | Metodología | 
