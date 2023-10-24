@@ -6,6 +6,7 @@
 
 ----------
 #### Sprint 1
+* [Video Semana 3](Reunión-Semana3)
 
 ----------
 #### Sprint 2
