@@ -8,6 +8,7 @@
 ----------
 #### Sprint 1
 * [Video Semana 3](Reunión-Semana3)
+* [Video Semana 4](Reunión-Semana4)
 * [Documento de arquitectura](Documento-arquitectura)
 
 ----------
