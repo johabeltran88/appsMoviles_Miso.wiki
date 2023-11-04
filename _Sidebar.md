@@ -10,7 +10,7 @@
 * [Video Semana 3](Reunión-Semana3)
 * [Video Semana 4](Reunión-Semana4)
 * [Documento de arquitectura](Documento-arquitectura)
-* [Documento de estrategia de pruebas](Documento-pruebas-sprint1)
+* [Documento de estrategia de pruebas y Resultados de las pruebas](Documento-pruebas-sprint1)
 ----------
 #### Sprint 2
 
