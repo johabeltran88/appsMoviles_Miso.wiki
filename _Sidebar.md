@@ -13,6 +13,7 @@
 * [Documento de estrategia de pruebas y resultados](Documento-pruebas-sprint1)
 ----------
 #### Sprint 2
+* [Video Semana 5](Reunión-Semana5)
 
 ----------
 #### Sprint 3
