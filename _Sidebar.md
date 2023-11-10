@@ -11,6 +11,7 @@
 * [Video Semana 4](Reunión-Semana4)
 * [Documento de arquitectura](Documento-arquitectura)
 * [Documento de estrategia de pruebas y resultados](Documento-pruebas-sprint1)
+* [Retrospectica Sprint 1](Retrospectiva-Sprint-1)
 ----------
 #### Sprint 2
 * [Video Semana 5](Reunión-Semana5)
