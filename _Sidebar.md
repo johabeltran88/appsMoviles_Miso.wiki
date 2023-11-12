@@ -15,6 +15,8 @@
 ----------
 #### Sprint 2
 * [Video Semana 5](Reunión-Semana5)
+* [Documento de arquitectura](Documento-arquitectura-version-2)
+* [Documento de estrategia de pruebas y resultados](Documento-pruebas-sprint2)
 
 ----------
 #### Sprint 3
