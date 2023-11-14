@@ -1,0 +1,1 @@
+[Reunión semana 6](https://drive.google.com/file/d/1XWyWn71W7CwiWEDj3rAJlZdO6YLzvOtJ/view?usp=sharing)
