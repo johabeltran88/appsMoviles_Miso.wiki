@@ -18,6 +18,7 @@
 * [Video Semana 6](Reunión-Semana6)
 * [Documento de arquitectura](Documento-arquitectura-version-2)
 * [Documento de estrategia de pruebas y resultados](Documento-pruebas-sprint2)
+* [Reflexión de estimación y gráfica de velocidad](Reflexión-Estimación-Gráfica-Velocidad)
 
 ----------
 #### Sprint 3
