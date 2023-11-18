@@ -37,4 +37,12 @@ Se puede observar que con las micro-optimizaciones al iniciar la aplicación con
 #### Durante el funcionamiento de la aplicación
 ![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/74e31ee6-1fc0-4179-84d0-b1c91c6279dc)
 
-Se observa que el consumo de energía se mantiene por debajo de light pero general son muy parecidas.
+Por otro lado, de acuerdo a lo anterior, se observa que el consumo de energía durante la ejecución de las funciones de la aplicación se mantiene por debajo de light pero en general son muy parecidas las gráficas.
+
+### Memoria Antes de agregar Micro-Optimizaciones
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/1dbf6692-30aa-4a8b-886b-6d22711d7c9a)
+
+### Memoria Después de agregar Micro-Optimizaciones
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/c012252d-96f6-46dc-b17b-8eef1b03bce5)
+
+En las imágenes anteriores se puede observar que con la optimización se activan los garbage collection memory; adicionalmente al inicio de la aplicación se observa una rampa de memoria mientras que en el antes la aplicación inicia utilizando la memoria en el valor de trabajo de operación.
