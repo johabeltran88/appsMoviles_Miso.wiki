@@ -16,3 +16,7 @@ Con respecto a lo anterior, se describirán los cambios más significativos en l
 | Mejora Desempeño | Adaptadores de álbum y artista | Este ajuste se realizó para el listado tanto de álbumes como de artistas en el cual se verifica que si el listado que envía el repositorio es diferente al listado que se tiene en la vista, actualiza la lista de la vista, de lo contrario no hace nada; esto con el objetivo de evitar retransmitir las listas.
 
 ## Perfilamiento
+
+En esta actividad, ejecutamos el perfilamiento antes y después de implementar las micro-optimizaciones, a continuación se podrá observar la diferencia:
+
+# CPU
