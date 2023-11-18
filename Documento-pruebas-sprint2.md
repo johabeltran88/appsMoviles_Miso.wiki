@@ -1,5 +1,6 @@
 [Estrategia de pruebas.pdf](https://github.com/johabeltran88/appsMoviles_Miso/files/13401232/Estrategia.de.pruebas.pdf)
-[inventario-pruebas-exploratorias (5).xlsx](https://github.com/johabeltran88/appsMoviles_Miso/files/13401233/inventario-pruebas-exploratorias.5.xlsx)
+
+[inventario-pruebas-exploratorias.xlsx](https://github.com/johabeltran88/appsMoviles_Miso/files/13401235/inventario-pruebas-exploratorias.xlsx)
 
 # Resultados de la estrategia de Pruebas
 Los resultados de las pruebas manuales permitieron encontrar 3 issues: https://github.com/johabeltran88/appsMoviles_Miso/issues/78, https://github.com/johabeltran88/appsMoviles_Miso/issues/85, https://github.com/johabeltran88/appsMoviles_Miso/issues/86 y https://github.com/johabeltran88/appsMoviles_Miso/issues/88. Estos issues ya fueron cerrados y corregidos por parte del equipo de desarrollo. 
