@@ -45,4 +45,12 @@ Por otro lado, de acuerdo a lo anterior, se observa que el consumo de energía d
 ### Memoria Después de agregar Micro-Optimizaciones
 ![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/c012252d-96f6-46dc-b17b-8eef1b03bce5)
 
-En las imágenes anteriores se puede observar que con la optimización se activan los garbage collection memory; adicionalmente al inicio de la aplicación se observa una rampa de memoria mientras que en el antes la aplicación inicia utilizando la memoria en el valor de trabajo de operación.
+En las imágenes anteriores se puede observar que con la optimización se activan los garbage collection memory; adicionalmente al inicio de la aplicación se observa una rampa de memoria mientras que en el antes la aplicación inicia utilizando la memoria en el valor de trabajo de operación; pero en general las gráficas tienen el mismo comportamiento durante cada actividad ejecutada.
+
+### CPU Antes de agregar Micro-Optimizaciones
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/b8394f01-f5a9-4b67-80fa-1727b66bd5ca)
+
+### CPU Después de agregar Micro-Optimizaciones
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/a9001b84-a6da-4258-a8c2-982cf611c68f)
+
+Se puede observar que con las micro-optimizaciones al iniciar la aplicación consume más CPU que cuando no las tenía; después de que la aplicación ya ha iniciado el comportamiento del consumo de CPU busca ponerse constante a diferencia de la aplicación sin optimizaciones en la cual tiene unos picos y bajas del procesamiento de la CPU más pronunciados.
