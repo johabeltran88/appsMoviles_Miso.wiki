@@ -53,4 +53,4 @@ En las imágenes anteriores se puede observar que con la optimización se activa
 ### CPU Después de agregar Micro-Optimizaciones
 ![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/a9001b84-a6da-4258-a8c2-982cf611c68f)
 
-Se puede observar que con las micro-optimizaciones al iniciar la aplicación consume más CPU que cuando no las tenía; después de que la aplicación ya ha iniciado el comportamiento del consumo de CPU busca ponerse constante a diferencia de la aplicación sin optimizaciones en la cual tiene unos picos y bajas del procesamiento de la CPU más pronunciados.
+Se puede observar que con las micro-optimizaciones al iniciar la aplicación consume más CPU que cuando no las tenía; después de que la aplicación ya ha iniciado el comportamiento del consumo de CPU busca ponerse constante a diferencia de la aplicación sin optimizaciones en la cual tiene unos picos y bajas del procesamiento de la CPU más pronunciados. Adicionalmente, se puede observar una reducción de los hilos de ejecución.
