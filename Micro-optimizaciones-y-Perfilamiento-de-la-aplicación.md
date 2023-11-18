@@ -19,4 +19,22 @@ Con respecto a lo anterior, se describirán los cambios más significativos en l
 
 En esta actividad, ejecutamos el perfilamiento antes y después de implementar las micro-optimizaciones, a continuación se podrá observar la diferencia:
 
-# CPU
+### Energía Antes de agregar Micro-Optimizaciones
+#### Al iniciar la aplicación
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/73906e5e-fdb7-4f50-8f15-f1972b3819e5)
+
+### Energía Después de agregar Micro-Optimizaciones
+#### Al iniciar la aplicación
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/4fa053a8-802f-4cd0-98fe-5d0e8f64cd10)
+
+Se puede observar que con las micro-optimizaciones al iniciar la aplicación consume más energía que cuando no las tenía
+
+### Energía Antes de agregar Micro-Optimizaciones
+#### Durante el funcionamiento de la aplicación
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/58a32b8d-3b5a-4acd-ae04-7af3f1bca9ed)
+
+### Energía Después de agregar Micro-Optimizaciones
+#### Durante el funcionamiento de la aplicación
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/74e31ee6-1fc0-4179-84d0-b1c91c6279dc)
+
+Se observa que el consumo de energía se mantiene por debajo de light pero general son muy parecidas.
