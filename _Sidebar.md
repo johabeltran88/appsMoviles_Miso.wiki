@@ -19,6 +19,7 @@
 * [Documento de arquitectura](Documento-arquitectura-version-2)
 * [Documento de estrategia de pruebas y resultados](Documento-pruebas-sprint2)
 * [Reflexión de estimación y gráfica de velocidad](Reflexión-Estimación-Gráfica-Velocidad)
+* [Micro-optimizaciones y Perfilamiento](Micro-optimizaciones-y-Perfilamiento-de-la-aplicación)
 
 ----------
 #### Sprint 3
