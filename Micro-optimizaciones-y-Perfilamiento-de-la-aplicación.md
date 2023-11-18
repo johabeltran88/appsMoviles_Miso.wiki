@@ -12,5 +12,7 @@ Con respecto a lo anterior, se describirán los cambios más significativos en l
 ||| * Si no hay información en caché y el celular tiene conexión, se le solicitará el listado al servicio |
 ||| * Si hay información en caché, se retornará la misma |
 ||| Esto se realizó para disminuir el tiempo de consulta en los listados, evitando ir al servicio cada vez que acceden a los listados y no hay cambios presentes |
+| Corrutinas | En el adaptador de servicio para todas las Historias de usuario | Este ajuste se realizó para todos los métodos/Historias de usuario que tenemos implementados, los cuales son crear álbum, crear artista, crear coleccionista, crear comentario, traer álbumes y traer artistas.
+Esto con el objetivo de no bloquear el hilo principal con alguna de las acciones mencionadas anteriormente y en caso de que el hilo principal se encuentre ocupado, estas acciones se ejecutarán en segundo plano |
 
 ## Perfilamiento
