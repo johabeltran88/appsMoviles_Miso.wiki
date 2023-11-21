@@ -23,5 +23,6 @@
 
 ----------
 #### Sprint 3
+* [Video Semana 6](Reunión-Semana7)
 
 ----------
