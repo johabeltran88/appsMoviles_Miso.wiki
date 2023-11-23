@@ -25,5 +25,6 @@
 #### Sprint 3
 * [Video Semana 7](Reunión-Semana7)
 * [Documento de arquitectura](Documento-arquitectura-version-2)
+* [Reflexión de estimación y gráfica de velocidad Iteración 2](Reflexión-Estimación-Gráfica-Velocidad-Iteración-2)
 
 ----------
