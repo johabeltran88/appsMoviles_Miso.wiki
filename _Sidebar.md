@@ -24,5 +24,6 @@
 ----------
 #### Sprint 3
 * [Video Semana 7](Reunión-Semana7)
+* [Documento de arquitectura](Documento-arquitectura-version-2)
 
 ----------
