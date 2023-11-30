@@ -30,5 +30,6 @@
 * [Reflexión de estimación y gráfica de velocidad Iteración 2](Reflexión-Estimación-Gráfica-Velocidad-Iteración-2)
 * [Documento de estrategia de pruebas y resultados](Documento-pruebas-sprint3)
 * [Micro-Optimizaciones, Perfilamiento y Accesibilidad](Micro-optimizaciones,-Perfilamiento-y-Accesibilidad-de-la-aplicación)
+* [Pruebas aleatorias y de exploración sistemática](Pruebas-aleatorias-y-de-exploración-sistemática)
 
 ----------
