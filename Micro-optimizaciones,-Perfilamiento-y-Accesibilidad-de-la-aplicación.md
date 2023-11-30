@@ -66,3 +66,20 @@ Estos errores fueron corregidos y los cambios fueron corroborados utilizando el 
 2. Se usó también el analizador de código estático de Android studio, el cual no arrojó ninguna observación, error, o advertencia que tuviera que ver con problemas de accesibilidad de la aplicación.  
 
 3. Finalmente se utilizó la herramienta de Talk Back de Android, y se analizaron todos los elementos visuales de la app para asegurarnos de que la herramienta fuera precisa a la hora de describir dichos elementos. Corroboramos el correcto funcionamiento de la app al hacer pruebas manuales de todas las HUs implementadas hasta este Sprint, y cerciorándonos de que un usuario con discapacidad visual es capaz de tener un control absoluto de la app con la herramienta de TalkBack.  
+
+A partir del uso de estar herramientas, mostramos a continuación un antes y un después de algunas vistas de la app que muestra un evidente cambio que mejora la accesibilidad de nuestro producto:
+
+Página de inicio:
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/5341117/fd1d9c93-f698-4635-a52f-0d2d7046f5b2)
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/5341117/da2319a1-fc21-4822-986e-8c8f10909961)
+
+Vista Home visitor:
+
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/5341117/afda03e9-af30-4c28-ace8-e74dac5a6433)
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/5341117/7a2c0f74-70e9-48d0-873c-d9b6fd256840)
+
+Vista Agregar Album:
+
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/5341117/e24b42ee-b03e-4b85-957f-9e165a4dac23)
+![image](https://github.com/johabeltran88/appsMoviles_Miso/assets/5341117/10cc51c6-5813-45c1-a6ec-d70e6c23dc15)
+
