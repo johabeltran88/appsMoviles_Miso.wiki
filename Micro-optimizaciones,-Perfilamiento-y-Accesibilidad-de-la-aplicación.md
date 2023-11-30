@@ -56,3 +56,13 @@ En las imágenes anteriores se puede observar que con la optimización se activa
 Se puede observar que con las micro-optimizaciones al iniciar la aplicación consume más CPU que cuando no las tenía; después de que la aplicación ya ha iniciado el comportamiento del consumo de CPU busca ponerse constante a diferencia de la aplicación sin optimizaciones en la cual tiene unos picos y bajas del procesamiento de la CPU más pronunciados. Adicionalmente, se puede observar una reducción de los hilos de ejecución.
 
 ### Accesibilidad
+
+Se hicieron pruebas de accesibilidad usando 3 estrategias distintas: 
+
+1. Se uso la app de Accessibility scanner: 
+A través del uso de esta app se lograron identificar varios errores o problemas de accesibilidad relacionados con el contraste y el tamaño de objetos en la UI.  
+Estos errores fueron corregidos y los cambios fueron corroborados utilizando el scanner nuevamente. 
+
+2. Se usó también el analizador de código estático de Android studio, el cual no arrojó ninguna observación, error, o advertencia que tuviera que ver con problemas de accesibilidad de la aplicación.  
+
+3. Finalmente se utilizó la herramienta de Talk Back de Android, y se analizaron todos los elementos visuales de la app para asegurarnos de que la herramienta fuera precisa a la hora de describir dichos elementos. Corroboramos el correcto funcionamiento de la app al hacer pruebas manuales de todas las HUs implementadas hasta este Sprint, y cerciorándonos de que un usuario con discapacidad visual es capaz de tener un control absoluto de la app con la herramienta de TalkBack.  
