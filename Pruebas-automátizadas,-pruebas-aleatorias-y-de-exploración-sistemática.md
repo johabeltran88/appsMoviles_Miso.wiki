@@ -1,3 +1,10 @@
+## Pruebas Unitarias
+
+A continuación se observa la evidencia de la ejecución de las pruebas unitarias para todas las historias de usuario
+![MicrosoftTeams-image (3)](https://github.com/johabeltran88/appsMoviles_Miso/assets/124108568/9a270ee3-c7d1-4008-b7a5-901b143a04e5)
+
+## Pruebas Aleatorias y de exploración sistemática
+
 Para las pruebas aleatorias utilizamos la herramienta de Monkey que esta incluida en el SDK de Android, para este caso lo realizamos bajo un emulador de un dispositivo Android.
 
 Para nuestro proyecto, lo primero que se hizo generar el APK, luego instalamos el emulador del dispositivo Android para instalar dicho APK, una vez instalada la aplicación mediante el comando: adb shell monkey -p com.example.test -v 100
